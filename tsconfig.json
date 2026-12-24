@@ -1,8 +1,12 @@
 {
   // This file is not used in compilation. It is here just for a nice editor experience.
-  // @ts-ignore
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
-    "baseUrl": "."
-  }
+    // TypeScript 7 removed baseUrl; null unsets the one inherited from @docusaurus/tsconfig
+    "baseUrl": null,
+    "paths": {
+      "@site/*": ["./*"]
+    }
+  },
+  "exclude": [".docusaurus", "build"]
 }

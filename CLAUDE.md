@@ -1,0 +1,40 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+Personal blog at https://andq95.github.io, built with Docusaurus 3 (classic preset, TypeScript, React 19).
+
+## Commands
+
+Bun is both the package manager and the runtime; Node is not needed. `bunfig.toml` sets `run.bun = true` so that `docusaurus` and `tsc` run on Bun despite their `node` shebangs. CI installs the Bun version pinned in `packageManager` in `package.json`.
+
+```
+bun install         # install (CI uses --frozen-lockfile, so commit bun.lock changes)
+bun start           # dev server with live reload
+bun run build       # production build into build/ (the only check CI runs)
+bun run serve       # serve the production build locally
+bun run typecheck   # tsc; not run in CI
+bun run clear       # clear the Docusaurus cache
+```
+
+Use `bun run build`, not `bun build`, which is Bun's own bundler.
+
+There is no test suite or linter.
+
+## Deployment
+
+- A PR to `main` triggers `test-deploy.yml`, which runs the build.
+- Merging that PR triggers `deploy.yml`, which builds and publishes to GitHub Pages through `actions/deploy-pages`. It triggers on a merged PR only, so **a direct push to `main` does not deploy**.
+- Changes have usually gone through a `dev` → `main` PR.
+
+## Things to know
+
+- `onBrokenLinks: 'throw'` makes any broken internal link fail the build. The navbar, footer (`docusaurus.config.ts`) and homepage (`src/pages/index.tsx`) all depend on the tutorial docs, so removing or renaming `docs/intro.md` means updating those too.
+- Much of the site is still the unmodified Docusaurus template: everything in `docs/`, `HomepageFeatures`, the footer, and the GitHub and `editUrl` links pointing to `facebook/docusaurus`. The author's own content is the `blog/` posts and the site title and tagline.
+- The root `index.html` ("Hello World") is not part of the Docusaurus build. The homepage is `src/pages/index.tsx`.
+- Google Analytics (`react-ga4`) is initialized only inside the homepage component, so a visit that lands directly on a blog post or doc does not load it.
+
+## Blog posts
+
+- Posts are named `blog/YYYY-MM-DD-name.md`. A post with images gets its own folder, with the images beside the markdown file and linked by relative path (see `blog/2024-06-08-tracking-everywhere.md/`, which is a directory despite its name).
+- Front matter uses `slug`, `title`, `authors: [andq]` and `tags`. Authors are defined in `blog/authors.yml`.

@@ -1,0 +1,3 @@
+[run]
+# Run package scripts on the Bun runtime, even for CLIs with a `node` shebang (docusaurus, tsc)
+bun = true
