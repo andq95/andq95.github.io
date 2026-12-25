@@ -1,0 +1,12 @@
+{
+  "name": "Turtle voyage",
+  "sprites": "art",
+  "pack": "static/game/sprites",
+  "about": "A mini game in a portfolio site. A turtle swims in an ocean, seen from above, to islands that show work experience and achievements.",
+  "style": {
+    "view": "topdown",
+    "tile": 16,
+    "character": 32,
+    "notes": "Bright and friendly. Turquoise water, warm sand."
+  }
+}

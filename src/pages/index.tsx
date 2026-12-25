@@ -1,47 +1,18 @@
-import clsx from "clsx";
-import Link from "@docusaurus/Link";
-import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
-import Layout from "@theme/Layout";
-import HomepageFeatures from "@site/src/components/HomepageFeatures";
-import Heading from "@theme/Heading";
-import ReactGA from "react-ga4";
+import {useEffect, type ReactNode} from 'react';
+import Layout from '@theme/Layout';
+import ReactGA from 'react-ga4';
+import DryLand from '@site/src/components/DryLand';
+import Voyage from '@site/src/components/Voyage';
 
-import styles from "./index.module.css";
-
-function HomepageHeader() {
-  const { siteConfig } = useDocusaurusContext();
-  return (
-    <header className={clsx("hero hero--primary", styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro"
-          >
-            Docusaurus Tutorial - 5min ⏱️
-          </Link>
-        </div>
-      </div>
-    </header>
-  );
-}
-
-export default function Home(): JSX.Element {
-  const { siteConfig } = useDocusaurusContext();
-  ReactGA.initialize("G-YS7V4J17HJ");
+export default function Home(): ReactNode {
+  useEffect(() => ReactGA.initialize('G-YS7V4J17HJ'), []);
 
   return (
-    <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />"
-    >
-      <HomepageHeader />
+    <Layout description="An Dang is a Technical Lead at Blockpass in Ho Chi Minh City. Steer a sleepy turtle between the islands of this career, or read the travel notes.">
       <main>
-        <HomepageFeatures />
+        <h1 className="sr-only">An Dang, Technical Lead at Blockpass in Ho Chi Minh City</h1>
+        <Voyage />
+        <DryLand />
       </main>
     </Layout>
   );

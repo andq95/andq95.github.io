@@ -1,30 +1,108 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
-
-/* You can override the default Infima variables here. */
+/* Colors and fonts of the whole site. Light is day on the sea, dark is night. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --sea: #2fb9c6;
+  /* Multiplied with the pixel art. White changes nothing. */
+  --dusk: #fff;
+  --ink: #0b3b36;
+  --soft: #24564f;
+  --line: #b9d3b4;
+  --title-font: 'Baloo 2', 'Be Vietnam Pro', system-ui, sans-serif;
+
+  --ifm-font-family-base: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ifm-heading-font-family: var(--title-font);
+  --ifm-background-color: #f1f8e6;
+  --ifm-navbar-background-color: #f1f8e6;
+  --ifm-font-color-base: var(--ink);
+  --ifm-heading-color: var(--ink);
+  --ifm-color-primary: #1d6f62;
+  --ifm-color-primary-dark: #1a6458;
+  --ifm-color-primary-darker: #195e53;
+  --ifm-color-primary-darkest: #144e45;
+  --ifm-color-primary-light: #207a6c;
+  --ifm-color-primary-lighter: #218071;
+  --ifm-color-primary-lightest: #269080;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+/* Infima uses this selector too, so a shorter one would lose. */
+html[data-theme='dark'] {
+  --sea: #1b6d8c;
+  --dusk: #9496b4;
+  --ink: #f3f8e8;
+  --soft: #bfd6cf;
+  --line: #2b606c;
+
+  --ifm-background-color: #0b2a33;
+  --ifm-navbar-background-color: #0b2a33;
+  --ifm-color-primary: #8fd3cc;
+  --ifm-color-primary-dark: #76c9c1;
+  --ifm-color-primary-darker: #6ac4bb;
+  --ifm-color-primary-darkest: #49b2a8;
+  --ifm-color-primary-light: #a8ddd7;
+  --ifm-color-primary-lighter: #b4e2dd;
+  --ifm-color-primary-lightest: #d9f0ed;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+.navbar {
+  box-shadow: none;
+}
+
+.navbar__title {
+  font-family: var(--title-font);
+  font-size: 22px;
+}
+
+.navbar__logo img {
+  image-rendering: pixelated;
+}
+
+.footer {
+  --ifm-footer-background-color: transparent;
+  --ifm-footer-color: var(--ink);
+  --ifm-footer-link-color: var(--ink);
+  --ifm-footer-padding-vertical: 20px;
+}
+
+/* One line: the motto on the left, the links on the right. */
+.footer .container {
+  box-sizing: border-box;
+  max-width: calc(1200px - 2 * clamp(16px, 4vw, 48px));
+  padding-inline: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 28px;
+  padding-top: 20px;
+  border-top: 2px solid var(--line);
+}
+
+.footer .footer__links {
+  order: 2;
+  margin: 0;
+}
+
+.footer .footer__link-item {
+  display: inline-block;
+  padding: 9px 0;
+  font-weight: 600;
+}
+
+.footer .footer__copyright {
+  font-family: var(--title-font);
+  font-size: 22px;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* Only for screen readers and search engines. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

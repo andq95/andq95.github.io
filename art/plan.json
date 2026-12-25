@@ -1,0 +1,124 @@
+{
+  "assets": [
+    {
+      "name": "turtle",
+      "type": "character",
+      "size": [48, 48],
+      "animations": ["idle_down", "idle_up", "idle_side", "swim_down", "swim_up", "swim_side", "happy_down", "happy_up", "happy_side"],
+      "stage": "first",
+      "why": "The visitor steers it between the islands, and it celebrates when it arrives"
+    },
+    {
+      "name": "ground",
+      "type": "tile",
+      "size": [16, 16],
+      "animations": ["sea", "sand", "grass"],
+      "stage": "first",
+      "why": "The ocean to swim in, and the shared sand and grass that every island is built from"
+    },
+    {
+      "name": "water",
+      "type": "effect",
+      "size": [32, 32],
+      "animations": ["ripple", "glint"],
+      "stage": "first",
+      "why": "Makes the still sea tiles look like moving water"
+    },
+    {
+      "name": "buoy",
+      "type": "prop",
+      "size": [32, 32],
+      "animations": ["waiting", "ready", "visited"],
+      "stage": "first",
+      "why": "Floats at each island's shore and shows whether it is new, close enough to open, or already seen"
+    },
+    {
+      "name": "campus",
+      "type": "prop",
+      "size": [64, 64],
+      "animations": ["idle"],
+      "stage": "first",
+      "why": "Landmark of island 1: a university building with a waving flag, for the Bachelor's degree"
+    },
+    {
+      "name": "seedling",
+      "type": "prop",
+      "size": [64, 64],
+      "animations": ["idle"],
+      "stage": "first",
+      "why": "Landmark of island 2: a big sprout in a wooden crate, for the one-month trial and the young Blockpass project"
+    },
+    {
+      "name": "gate",
+      "type": "prop",
+      "size": [64, 64],
+      "animations": ["idle"],
+      "stage": "first",
+      "why": "Landmark of island 3: a welcoming gate with a big padlock and key, for the user registration flow"
+    },
+    {
+      "name": "crane",
+      "type": "prop",
+      "size": [64, 64],
+      "animations": ["idle"],
+      "stage": "first",
+      "why": "Landmark of island 4: a harbour crane that moves a crate, for automated builds and deployments"
+    },
+    {
+      "name": "lighthouse",
+      "type": "prop",
+      "size": [64, 64],
+      "animations": ["idle"],
+      "stage": "first",
+      "why": "Landmark of island 5: a lighthouse with a turning light, for the reviews and standards that guide others"
+    },
+    {
+      "name": "castle",
+      "type": "prop",
+      "size": [64, 64],
+      "animations": ["idle"],
+      "stage": "first",
+      "why": "Landmark of island 6: a castle with two towers joined by a bridge, for leading two developers and owning the architecture"
+    },
+    {
+      "name": "wake",
+      "type": "effect",
+      "size": [48, 48],
+      "animations": ["trail", "splash"],
+      "stage": "later",
+      "why": "Foam behind the swimming turtle and a splash on arrival, so that steering feels better"
+    },
+    {
+      "name": "scenery",
+      "type": "prop",
+      "size": [32, 32],
+      "animations": ["palm", "bush", "rock", "reef"],
+      "stage": "later",
+      "why": "Small things on and around the islands, so that they look less alike"
+    },
+    {
+      "name": "keepsakes",
+      "type": "prop",
+      "size": [16, 16],
+      "animations": ["gamepad", "cap", "key", "barrel", "book", "shield"],
+      "stage": "later",
+      "why": "Small finds for the smaller things: Gameloft, the degrees, OAuth, databases, tests and API docs, and security"
+    },
+    {
+      "name": "bug",
+      "type": "prop",
+      "size": [16, 16],
+      "animations": ["sleep", "found"],
+      "stage": "later",
+      "why": "Five napping bugs to look for, as a small extra game"
+    },
+    {
+      "name": "compass",
+      "type": "prop",
+      "size": [32, 32],
+      "animations": ["idle"],
+      "stage": "later",
+      "why": "Landmark of the empty \"Not explored yet\" island, which invites visitors to get in touch"
+    }
+  ]
+}

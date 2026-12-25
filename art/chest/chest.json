@@ -1,0 +1,584 @@
+{
+  "name": "chest",
+  "type": "prop",
+  "size": [
+    32,
+    32
+  ],
+  "palette": {
+    "k": "#2a1a2e",
+    "x": "#e5a566",
+    "w": "#c9804a",
+    "W": "#a35c3f",
+    "o": "#7c4a3a",
+    "n": "#4d2a35",
+    "L": "#fff0a0",
+    "y": "#ffcf4a",
+    "Y": "#e09a35",
+    "f": "#ffffff",
+    "s": "#f2dba4",
+    "d": "#dcb47a"
+  },
+  "layers": [
+    "inside",
+    "lid",
+    "body",
+    "sand",
+    "spark"
+  ],
+  "outline": {
+    "color": "k",
+    "parts": [
+      "body",
+      "lid_closed",
+      "lid_half",
+      "lid_open"
+    ]
+  },
+  "parts": {
+    "body": [
+      "yyyyyyyyyyyyyyyyyY",
+      "yxxxxxxLyyYxxxxxxY",
+      "ywwwwwwykkYwwwwwwY",
+      "ywwwwwwyyYYwwwwwwY",
+      "yooooooooooooooooY",
+      "ywwwwwwwwwwwwwwwwY",
+      "YWWWWWWWWWWWWWWWWY"
+    ],
+    "lid_closed": [
+      "..yLyxxxxxxxxLyY..",
+      ".yxLyxxxxxxxxLyxY.",
+      "ywwyYwwwwwwwwyYwwY",
+      "ywwyYwwwwwwwwyYwwY",
+      "yooYYooooooooYYooY",
+      "yWWyYWWWWWWWWyYWWY"
+    ],
+    "lid_half": [
+      ".yxLyxxxxxxxxLyxY.",
+      "ywwyYwwwwwwwwyYwwY",
+      "yooYYooooooooYYooY",
+      "yyyyyyyyyYYYYYYYYY"
+    ],
+    "lid_open": [
+      "..yyyyyyyyyyyyYY..",
+      ".yooooooooooooooY.",
+      "yooooooooooooooooY",
+      "ynnnnnnnnnnnnnnnnY",
+      "yooooooooooooooooY",
+      "yyyyyyyyyYYYYYYYYY"
+    ],
+    "seam": [
+      "kkkkkkkkkkkkkkkkkkkk"
+    ],
+    "gap": [
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk"
+    ],
+    "inside": [
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk"
+    ],
+    "glow_a": [
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnYYnnnnnnnnk",
+      "knnnnnnnYYYYnnnnnnnk",
+      "knnnnnnYYYYYYnnnnnnk",
+      "knnnnnYYYyyYYYnnnnnk",
+      "knnnnYYYyyyyYYYnnnnk",
+      "knnnYYYyyyyyyYYYnnnk"
+    ],
+    "glow_b": [
+      "knnnnnnnnnnnnnnnnnnk",
+      "knnnnnnnnYYnnnnnnnnk",
+      "knnnnnnnYYYYnnnnnnnk",
+      "knnnnnnYYYYYYnnnnnnk",
+      "knnnnnYYYyyYYYnnnnnk",
+      "knnnnYYYyyyyYYYnnnnk",
+      "knnnYYYyyyyyyYYYnnnk",
+      "knnYYYyyyyyyyyYYYnnk",
+      "knYYYyyyyyyyyyyYYYnk"
+    ],
+    "sand": [
+      ".d....................d.",
+      "dsd..................dsd",
+      "sssd................dsss"
+    ],
+    "spark_s": [
+      ".L.",
+      "LfL",
+      ".L."
+    ],
+    "spark_b": [
+      "..L..",
+      "..f..",
+      "LfffL",
+      "..f..",
+      "..L.."
+    ],
+    "rays_a": [
+      "L.......L.......L",
+      ".L......L......L.",
+      ".................",
+      "................."
+    ],
+    "rays_b": [
+      "y.......L.......y",
+      "y.......L.......y"
+    ]
+  },
+  "animations": [
+    {
+      "name": "closed",
+      "loop": true,
+      "frames": [
+        {
+          "ms": 1500,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 16
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 80,
+          "cels": {
+            "inside": {
+              "part": "gap",
+              "x": 6,
+              "y": 20
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 15
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 90,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 16
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 80,
+          "cels": {
+            "inside": {
+              "part": "gap",
+              "x": 6,
+              "y": 20
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 15
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 260,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 16
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 90,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 16
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            },
+            "spark": {
+              "part": "spark_s",
+              "x": 8,
+              "y": 16
+            }
+          }
+        },
+        {
+          "ms": 120,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 16
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            },
+            "spark": {
+              "part": "spark_b",
+              "x": 7,
+              "y": 15
+            }
+          }
+        },
+        {
+          "ms": 90,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 16
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            },
+            "spark": {
+              "part": "spark_s",
+              "x": 8,
+              "y": 16
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "open",
+      "loop": false,
+      "frames": [
+        {
+          "ms": 120,
+          "cels": {
+            "inside": {
+              "part": "seam",
+              "x": 6,
+              "y": 22
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 17
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 70,
+          "cels": {
+            "inside": {
+              "part": "inside",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_closed",
+              "x": 7,
+              "y": 13
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 70,
+          "cels": {
+            "inside": {
+              "part": "glow_a",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_half",
+              "x": 7,
+              "y": 13
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 80,
+          "cels": {
+            "inside": {
+              "part": "glow_b",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_open",
+              "x": 7,
+              "y": 11
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            },
+            "spark": {
+              "part": "rays_a",
+              "x": 8,
+              "y": 5
+            }
+          }
+        },
+        {
+          "ms": 110,
+          "cels": {
+            "inside": {
+              "part": "glow_b",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_open",
+              "x": 7,
+              "y": 12
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            },
+            "spark": {
+              "part": "rays_b",
+              "x": 8,
+              "y": 3
+            }
+          }
+        },
+        {
+          "ms": 160,
+          "cels": {
+            "inside": {
+              "part": "glow_b",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_open",
+              "x": 7,
+              "y": 12
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "opened",
+      "loop": true,
+      "frames": [
+        {
+          "ms": 500,
+          "cels": {
+            "inside": {
+              "part": "glow_b",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_open",
+              "x": 7,
+              "y": 12
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        },
+        {
+          "ms": 500,
+          "cels": {
+            "inside": {
+              "part": "glow_a",
+              "x": 6,
+              "y": 14
+            },
+            "lid": {
+              "part": "lid_open",
+              "x": 7,
+              "y": 12
+            },
+            "body": {
+              "part": "body",
+              "x": 7,
+              "y": 23
+            },
+            "sand": {
+              "part": "sand",
+              "x": 4,
+              "y": 29
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
