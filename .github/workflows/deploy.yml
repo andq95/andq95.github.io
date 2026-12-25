@@ -1,17 +1,19 @@
 name: Deploy to GitHub Pages
 
+# Runs on main itself: the github-pages environment does not accept the ref of a pull request.
 on:
-  pull_request:
-    types:
-      - closed
+  push:
     branches:
       - main
-    # Review gh actions docs if you want to further define triggers, paths, etc
-    # https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#on
+  # A button on the Actions page, to publish again without a change.
+  workflow_dispatch:
+
+# Never two deployments at once. The newest waits for the running one.
+concurrency:
+  group: pages
 
 jobs:
   build:
-    if: github.event.pull_request.merged == true
     name: Build Docusaurus
     runs-on: ubuntu-latest
     steps:
@@ -33,7 +35,6 @@ jobs:
           path: build
 
   deploy:
-    if: github.event.pull_request.merged == true
     name: Deploy to GitHub Pages
     needs: build
 
