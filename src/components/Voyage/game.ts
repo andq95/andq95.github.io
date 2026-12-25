@@ -334,7 +334,10 @@ class VoyageScene extends Phaser.Scene {
   private frame() {
     const { followOffset: now } = this.cameras.main, mark = this.at && this.landmarkOf(this.at.sprite);
     const x = mark ? (this.turtle.x - mark.x) / 2 : 0, y = mark ? (this.turtle.y - mark.y + 28) / 2 : 0, step = 0.05;
-    now.set(now.x + (x - now.x) * step, now.y + (y - now.y) * step);
+    // On a small screen both do not fit. Then the turtle must stay in view, and clear of the buttons.
+    const { width, height } = this.cameras.main.worldView, most = { x: Math.max(0, width / 2 - 36), y: Math.max(0, height / 2 - 44) };
+    const aim = { x: Phaser.Math.Clamp(x, -most.x, most.x), y: Phaser.Math.Clamp(y, -most.y, most.y) };
+    now.set(now.x + (aim.x - now.x) * step, now.y + (aim.y - now.y) * step);
   }
 
   /** Is there something to tell? */

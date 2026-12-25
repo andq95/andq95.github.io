@@ -15,8 +15,9 @@ interface Note { title: string; when: string; text: string }
 const HELP = {
   loading: 'The turtle is waking up.',
   ready: 'Press "Drift on" and I swim from island to island. Or steer with the arrow keys, or tap the sea. Look for treasure chests and sleeping bugs: tap a bug, or press E near it.',
+  small: 'Tap the sea to steer. Find the treasure chests and the sleeping bugs.',
   failed: 'The sea did not load. You can still read the whole trip with the buttons.',
-} satisfies Record<Status, string>;
+} satisfies Record<Status | 'small', string>;
 
 /** How long the turtle rests at an island: enough to read the text. */
 const restFor = (text: string) => 3000 + text.length * 40;
@@ -176,7 +177,9 @@ export default function Voyage(): ReactNode {
           <h2 className={styles.title}>{title}</h2>
           <p className={styles.when}>{when}</p>
           <p className={styles.text}>{text}</p>
-          {!island && !note && status === 'ready' && <p className={styles.help}>{HELP.ready}</p>}
+          {!island && !note && status === 'ready' && (
+            <p className={styles.help}><span className={styles.forBig}>{HELP.ready}</span><span className={styles.forSmall}>{HELP.small}</span></p>
+          )}
           {!note && island?.links && (
             <p className={styles.links}>
               {island.links.map(({label, href}) => <a key={href} href={href}>{label}</a>)}
