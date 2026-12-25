@@ -1,0 +1,1230 @@
+{
+  "sprites": {
+    "bug": {
+      "type": "prop",
+      "image": "bug.png",
+      "data": "bug.json",
+      "size": [
+        16,
+        16
+      ],
+      "anchor": [
+        7,
+        14
+      ],
+      "body": [
+        14,
+        10
+      ],
+      "animations": {
+        "sleep": {
+          "frames": [
+            0,
+            9
+          ],
+          "loop": true,
+          "ms": 2020
+        },
+        "found": {
+          "frames": [
+            10,
+            18
+          ],
+          "loop": false,
+          "ms": 1175
+        }
+      }
+    },
+    "buoy": {
+      "type": "prop",
+      "image": "buoy.png",
+      "data": "buoy.json",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16.5,
+        29
+      ],
+      "body": [
+        21,
+        16
+      ],
+      "animations": {
+        "waiting": {
+          "frames": [
+            0,
+            5
+          ],
+          "loop": true,
+          "ms": 1560
+        },
+        "ready": {
+          "frames": [
+            6,
+            11
+          ],
+          "loop": true,
+          "ms": 1560
+        },
+        "visited": {
+          "frames": [
+            12,
+            17
+          ],
+          "loop": true,
+          "ms": 1560
+        }
+      }
+    },
+    "campus": {
+      "type": "prop",
+      "image": "campus.png",
+      "data": "campus.json",
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ],
+      "body": [
+        58,
+        61
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            5
+          ],
+          "loop": true,
+          "ms": 900
+        }
+      }
+    },
+    "castle": {
+      "type": "prop",
+      "image": "castle.png",
+      "data": "castle.json",
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        33,
+        63
+      ],
+      "body": [
+        56,
+        59
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            11
+          ],
+          "loop": true,
+          "ms": 1200
+        }
+      }
+    },
+    "chest": {
+      "type": "prop",
+      "image": "chest.png",
+      "data": "chest.json",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        32
+      ],
+      "body": [
+        24,
+        17
+      ],
+      "animations": {
+        "closed": {
+          "frames": [
+            0,
+            7
+          ],
+          "loop": true,
+          "ms": 2310
+        },
+        "open": {
+          "frames": [
+            8,
+            13
+          ],
+          "loop": false,
+          "ms": 610
+        },
+        "opened": {
+          "frames": [
+            14,
+            15
+          ],
+          "loop": true,
+          "ms": 1000
+        }
+      }
+    },
+    "compass": {
+      "type": "prop",
+      "image": "compass.png",
+      "data": "compass.json",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        31
+      ],
+      "body": [
+        28,
+        31
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            27
+          ],
+          "loop": true,
+          "ms": 3440
+        }
+      }
+    },
+    "crane": {
+      "type": "prop",
+      "image": "crane.png",
+      "data": "crane.json",
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ],
+      "body": [
+        46,
+        47
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            35
+          ],
+          "loop": true,
+          "ms": 4580
+        }
+      }
+    },
+    "gate": {
+      "type": "prop",
+      "image": "gate.png",
+      "data": "gate.json",
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ],
+      "body": [
+        62,
+        55
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            7
+          ],
+          "loop": true,
+          "ms": 3360
+        }
+      }
+    },
+    "ground": {
+      "type": "tile",
+      "image": "ground.png",
+      "data": "ground.json",
+      "size": [
+        16,
+        16
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "animations": {
+        "sea": {
+          "frames": [
+            0,
+            3
+          ],
+          "loop": false,
+          "ms": 400
+        },
+        "sand": {
+          "frames": [
+            4,
+            19
+          ],
+          "loop": false,
+          "ms": 1600
+        },
+        "sand_fill": {
+          "frames": [
+            20,
+            25
+          ],
+          "loop": false,
+          "ms": 600
+        },
+        "sand_south": {
+          "frames": [
+            26,
+            28
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "sand_west": {
+          "frames": [
+            29,
+            31
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "sand_east": {
+          "frames": [
+            32,
+            34
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "sand_north": {
+          "frames": [
+            35,
+            37
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "grass": {
+          "frames": [
+            38,
+            53
+          ],
+          "loop": false,
+          "ms": 1600
+        },
+        "grass_fill": {
+          "frames": [
+            54,
+            59
+          ],
+          "loop": false,
+          "ms": 600
+        },
+        "grass_south": {
+          "frames": [
+            60,
+            62
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "grass_west": {
+          "frames": [
+            63,
+            65
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "grass_east": {
+          "frames": [
+            66,
+            68
+          ],
+          "loop": false,
+          "ms": 300
+        },
+        "grass_north": {
+          "frames": [
+            69,
+            71
+          ],
+          "loop": false,
+          "ms": 300
+        }
+      },
+      "autotile": [
+        {
+          "mode": "fill",
+          "base": "sea"
+        },
+        {
+          "mode": "corners",
+          "base": "sand",
+          "variants": {
+            "3": "sand_south",
+            "6": "sand_west",
+            "9": "sand_east",
+            "12": "sand_north",
+            "15": "sand_fill"
+          }
+        },
+        {
+          "mode": "corners",
+          "base": "grass",
+          "variants": {
+            "3": "grass_south",
+            "6": "grass_west",
+            "9": "grass_east",
+            "12": "grass_north",
+            "15": "grass_fill"
+          }
+        }
+      ]
+    },
+    "keepsakes": {
+      "type": "prop",
+      "image": "keepsakes.png",
+      "data": "keepsakes.json",
+      "size": [
+        16,
+        16
+      ],
+      "anchor": [
+        8,
+        15
+      ],
+      "body": [
+        16,
+        11
+      ],
+      "animations": {
+        "gamepad": {
+          "frames": [
+            0,
+            7
+          ],
+          "loop": true,
+          "ms": 1955
+        },
+        "cap": {
+          "frames": [
+            8,
+            15
+          ],
+          "loop": true,
+          "ms": 1955
+        },
+        "key": {
+          "frames": [
+            16,
+            23
+          ],
+          "loop": true,
+          "ms": 1955
+        },
+        "barrel": {
+          "frames": [
+            24,
+            31
+          ],
+          "loop": true,
+          "ms": 1955
+        },
+        "book": {
+          "frames": [
+            32,
+            39
+          ],
+          "loop": true,
+          "ms": 1955
+        },
+        "shield": {
+          "frames": [
+            40,
+            47
+          ],
+          "loop": true,
+          "ms": 1955
+        }
+      }
+    },
+    "lighthouse": {
+      "type": "prop",
+      "image": "lighthouse.png",
+      "data": "lighthouse.json",
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ],
+      "body": [
+        54,
+        51
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            23
+          ],
+          "loop": true,
+          "ms": 2880
+        }
+      }
+    },
+    "scenery": {
+      "type": "prop",
+      "image": "scenery.png",
+      "data": "scenery.json",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16.5,
+        31
+      ],
+      "body": [
+        25,
+        27
+      ],
+      "animations": {
+        "palm": {
+          "frames": [
+            0,
+            11
+          ],
+          "loop": true,
+          "ms": 1680
+        },
+        "bush": {
+          "frames": [
+            12,
+            23
+          ],
+          "loop": true,
+          "ms": 1680
+        },
+        "rock": {
+          "frames": [
+            24,
+            24
+          ],
+          "loop": true,
+          "ms": 1000
+        },
+        "reef": {
+          "frames": [
+            25,
+            36
+          ],
+          "loop": true,
+          "ms": 1800
+        }
+      }
+    },
+    "seedling": {
+      "type": "prop",
+      "image": "seedling.png",
+      "data": "seedling.json",
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "body": [
+        32,
+        36
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            11
+          ],
+          "loop": true,
+          "ms": 1560
+        }
+      }
+    },
+    "turtle": {
+      "type": "character",
+      "view": "topdown",
+      "image": "turtle.png",
+      "data": "turtle.json",
+      "size": [
+        48,
+        48
+      ],
+      "anchor": [
+        24.5,
+        24.5
+      ],
+      "floats": true,
+      "body": [
+        37,
+        32
+      ],
+      "animations": {
+        "idle_down": {
+          "frames": [
+            0,
+            5
+          ],
+          "loop": true,
+          "ms": 1310
+        },
+        "idle_up": {
+          "frames": [
+            6,
+            11
+          ],
+          "loop": true,
+          "ms": 1310
+        },
+        "idle_side": {
+          "frames": [
+            12,
+            17
+          ],
+          "loop": true,
+          "ms": 1310
+        },
+        "swim_down": {
+          "frames": [
+            18,
+            23
+          ],
+          "loop": true,
+          "ms": 700
+        },
+        "swim_up": {
+          "frames": [
+            24,
+            29
+          ],
+          "loop": true,
+          "ms": 700
+        },
+        "swim_side": {
+          "frames": [
+            30,
+            35
+          ],
+          "loop": true,
+          "ms": 700
+        },
+        "happy_down": {
+          "frames": [
+            36,
+            43
+          ],
+          "loop": false,
+          "ms": 905
+        },
+        "happy_up": {
+          "frames": [
+            44,
+            51
+          ],
+          "loop": false,
+          "ms": 905
+        },
+        "happy_side": {
+          "frames": [
+            52,
+            59
+          ],
+          "loop": false,
+          "ms": 905
+        }
+      }
+    },
+    "wake": {
+      "type": "effect",
+      "image": "wake.png",
+      "data": "wake.json",
+      "size": [
+        48,
+        48
+      ],
+      "anchor": [
+        24.5,
+        24.5
+      ],
+      "animations": {
+        "trail": {
+          "frames": [
+            0,
+            9
+          ],
+          "loop": false,
+          "ms": 900
+        },
+        "splash": {
+          "frames": [
+            10,
+            21
+          ],
+          "loop": false,
+          "ms": 810
+        }
+      }
+    },
+    "water": {
+      "type": "effect",
+      "image": "water.png",
+      "data": "water.json",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16.5,
+        16.5
+      ],
+      "animations": {
+        "ripple": {
+          "frames": [
+            0,
+            9
+          ],
+          "loop": false,
+          "ms": 1300
+        },
+        "glint": {
+          "frames": [
+            10,
+            20
+          ],
+          "loop": false,
+          "ms": 880
+        }
+      }
+    }
+  },
+  "maps": {
+    "ocean": {
+      "tiles": "ground",
+      "legend": {
+        "s": "sand",
+        "g": [
+          "sand",
+          "grass"
+        ]
+      },
+      "rows": [
+        "........................................................................................................................................",
+        "........................................................................................................................................",
+        "........................................................................................................................................",
+        ".......................................................ssssss...........................................................................",
+        "...................................................sssssggggss..........................................................................",
+        "..................................................ssggggggggss..........................................................................",
+        ".................................................ssggggggsssss...ssss...................................................................",
+        ".................................................sgggggggsss......sss...................................................................",
+        ".................................................sgggggggs..............................................................................",
+        "................................................ssggggggss..............................................................................",
+        "................................................sgggsssss.......................................sssss.ssss..............................",
+        "................................................sgggssss........................................sgggsssssss.............................",
+        "................................................sssss........................................ssssgggggggggs.............................",
+        ".................................................sss........................................ssggggggggggggs..sss........................",
+        "...................................ssss.........................sssss.......................ssgggggggggssss..ssss.......................",
+        "..................................ssggss.......................sssggsss....sss..............ssssgggggggsss..............................",
+        ".................................ssggggss...................ssssggggggss...ssss..............sssgggggggss...............................",
+        ".................................sggggggs............sss....ssssggggggss.......................sgggggggs................................",
+        ".................................sggggggs...........ssss....ssssggggggss.......................ssggggsss................................",
+        "................................sssggggss......................ssgggggss.......................ssggssss.................................",
+        "................................sssgggss.......................ssssssss........................ssssss.......................sssss.......",
+        "......................ssss......sssggss........................sssss............................ssss......................sssssssss.....",
+        ".....................ssggss.......ssss..........................ssss................sss..................................sssssggssss....",
+        ".................ssssssggss.........................................................ssss................................sssssggggsss....",
+        "...............sssggggsggss........................................................sssss................................ssssssggssss....",
+        "...............sgggggggggss...........................................ssss........ssggs................................ssssssssssss.....",
+        "..............ssggggggggss.............................................sss........ssggs................................sssssssssss......",
+        "..............ssggggggggss......................................................ssssggs..................................ssssssss.......",
+        "..............ssggggggggss....sss...............................................sggggss....................................ssss.........",
+        "..............sgggggggggs.....ssss.............................................ssggggss.................................................",
+        "..............sgggggggsss......................................................sgggggss......sss........................................",
+        "..............ssggsssss.....................................................ssssgggggss.....ssss........................................",
+        "...............ssss........................................................sssggggggss..................................................",
+        "...........................................................................sssgggssss...................................................",
+        ".............................................................................sssss......................................................",
+        "........................................................................................................................................"
+      ],
+      "places": [
+        {
+          "sprite": "turtle",
+          "x": 184,
+          "y": 352,
+          "name": "start"
+        },
+        {
+          "sprite": "campus",
+          "x": 336,
+          "y": 480
+        },
+        {
+          "sprite": "buoy",
+          "x": 452,
+          "y": 408,
+          "name": "university"
+        },
+        {
+          "sprite": "seedling",
+          "x": 592,
+          "y": 320
+        },
+        {
+          "sprite": "buoy",
+          "x": 688,
+          "y": 288,
+          "name": "infinity"
+        },
+        {
+          "sprite": "gate",
+          "x": 864,
+          "y": 160
+        },
+        {
+          "sprite": "buoy",
+          "x": 960,
+          "y": 176,
+          "name": "backend"
+        },
+        {
+          "sprite": "crane",
+          "x": 1088,
+          "y": 320
+        },
+        {
+          "sprite": "buoy",
+          "x": 1176,
+          "y": 352,
+          "name": "devops"
+        },
+        {
+          "sprite": "lighthouse",
+          "x": 1328,
+          "y": 512
+        },
+        {
+          "sprite": "buoy",
+          "x": 1424,
+          "y": 448,
+          "name": "backend-lead"
+        },
+        {
+          "sprite": "castle",
+          "x": 1600,
+          "y": 288
+        },
+        {
+          "sprite": "buoy",
+          "x": 1696,
+          "y": 312,
+          "name": "tech-lead"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 512,
+          "y": 470,
+          "name": "gameloft",
+          "animation": "gamepad"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 1072,
+          "y": 118,
+          "name": "oauth",
+          "animation": "key"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 864,
+          "y": 294,
+          "name": "bachelor",
+          "animation": "cap"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 1232,
+          "y": 262,
+          "name": "databases",
+          "animation": "barrel"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 1152,
+          "y": 422,
+          "name": "master",
+          "animation": "cap"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 1504,
+          "y": 502,
+          "name": "tests-and-docs",
+          "animation": "book"
+        },
+        {
+          "sprite": "keepsakes",
+          "x": 1776,
+          "y": 230,
+          "name": "safe-and-steady",
+          "animation": "shield"
+        },
+        {
+          "sprite": "scenery",
+          "x": 392,
+          "y": 398,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 376,
+          "y": 378,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 262,
+          "y": 480,
+          "animation": "bush"
+        },
+        {
+          "sprite": "bug",
+          "x": 274,
+          "y": 476,
+          "name": "bug-university"
+        },
+        {
+          "sprite": "scenery",
+          "x": 262,
+          "y": 520,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 286,
+          "y": 410,
+          "animation": "bush"
+        },
+        {
+          "sprite": "scenery",
+          "x": 196,
+          "y": 464,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 538,
+          "y": 334,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 616,
+          "y": 290,
+          "animation": "bush"
+        },
+        {
+          "sprite": "scenery",
+          "x": 600,
+          "y": 350,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 480,
+          "y": 262,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 944,
+          "y": 90,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 792,
+          "y": 206,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 816,
+          "y": 176,
+          "animation": "bush"
+        },
+        {
+          "sprite": "bug",
+          "x": 803,
+          "y": 172,
+          "name": "bug-backend"
+        },
+        {
+          "sprite": "scenery",
+          "x": 970,
+          "y": 106,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 742,
+          "y": 100,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 984,
+          "y": 300,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1006,
+          "y": 286,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1040,
+          "y": 288,
+          "animation": "bush"
+        },
+        {
+          "sprite": "bug",
+          "x": 1052,
+          "y": 284,
+          "name": "bug-devops"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1040,
+          "y": 360,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 990,
+          "y": 372,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1370,
+          "y": 382,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1352,
+          "y": 440,
+          "animation": "bush"
+        },
+        {
+          "sprite": "bug",
+          "x": 1362,
+          "y": 436,
+          "name": "bug-backend-lead"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1240,
+          "y": 520,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1216,
+          "y": 540,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1176,
+          "y": 470,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1496,
+          "y": 250,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1676,
+          "y": 248,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1650,
+          "y": 214,
+          "animation": "bush"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1536,
+          "y": 214,
+          "animation": "bush"
+        },
+        {
+          "sprite": "bug",
+          "x": 1548,
+          "y": 210,
+          "name": "bug-tech-lead"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1580,
+          "y": 332,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1538,
+          "y": 334,
+          "animation": "palm"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1456,
+          "y": 312,
+          "animation": "reef"
+        },
+        {
+          "sprite": "compass",
+          "x": 2000,
+          "y": 416
+        },
+        {
+          "sprite": "buoy",
+          "x": 1864,
+          "y": 416,
+          "name": "not-explored"
+        },
+        {
+          "sprite": "scenery",
+          "x": 2044,
+          "y": 448,
+          "animation": "rock"
+        },
+        {
+          "sprite": "scenery",
+          "x": 400,
+          "y": 180,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1150,
+          "y": 120,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1000,
+          "y": 480,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1400,
+          "y": 120,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1560,
+          "y": 470,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 1920,
+          "y": 150,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 2110,
+          "y": 250,
+          "animation": "reef"
+        },
+        {
+          "sprite": "scenery",
+          "x": 640,
+          "y": 500,
+          "animation": "reef"
+        }
+      ]
+    }
+  },
+  "files": {
+    "bug.png": "aa2f87dafaea561cfedaedcb929f1658de371312fb16ba50f29a59f65a8aa263",
+    "bug.json": "14ec61d26b48b144499a0f0c0fe51c753236875a359ed5aa802904a22342c176",
+    "buoy.png": "2b346f4d39c5ce772f45d8977cf533adb38844cc4e8e89795ca978627a6aeb63",
+    "buoy.json": "651a429bd34e99a5148690f3fa3cc06972cfb0a8ea2bd1e1cbb2d7c29cb208f2",
+    "campus.png": "2bad156a5ceef863df70723ddf049851429a90e37f9d60cef5c88b53670f7278",
+    "campus.json": "fed04636157b26f577c6068659fc39b29bad996981243c094b9fb5925788b6ec",
+    "castle.png": "c3897da7ade64ad40373539250c01199cd5ed8361a97233b152ca18f7b6cd2b8",
+    "castle.json": "f60a7d7ce1c89d6e2dc49925841b341255e0b3c213dd6b3ae4a49d56c000e67c",
+    "chest.png": "b5ba3a704fb7f6becb1024129551c37e5b98a68a3416fa05feab4b9fae5e0932",
+    "chest.json": "0e6c94ee5eadfa80bd99ed73cefc1a3d21a36d71592c02551aeaec0400492d8b",
+    "compass.png": "646057f51d5f1c9703846f45ae00c09cd4ef7a33ead5ef70b032f863bcf9adc2",
+    "compass.json": "ee86cf8f91c39295ddb0ac08cb861d1456221cda3a69529307d83d9d2acaa68a",
+    "crane.png": "2376d0e11b74a441bf22ff1d9a46379146c216113683dc56b94e17b491923a0a",
+    "crane.json": "2a95660671ca42131eb1de5e7a04ac9572a3b3e67cce93a5e762cdbf131ab899",
+    "gate.png": "588d58f207710c8d272d43df557ba280669c977d04f3a3689b9650bb98fa6862",
+    "gate.json": "208f830edfacfe9d7456f47462a19cf2c71f3296bd38ac74a68c76ebd5e3afb6",
+    "ground.png": "80fc6f5a4db930f8d7f1df6057f0a26952113b58a2e07d3d54b8d883437bb932",
+    "ground.json": "fc6b5828243967657e0aaae17c6348f77b1bf4fc79aff9f844c77dae8d486981",
+    "keepsakes.png": "83107eccc0aeea6f18aa838c3733b9ca824ea1c1772b3bed4954326a858c1538",
+    "keepsakes.json": "99abd30a82c3e16cbdd812df68ffbc7df3991e73e228104e6934c3834c097dec",
+    "lighthouse.png": "f829c9fd351c4674a6728d86c1e3384279ce075368b9ebf00b31d648c0d3ac8c",
+    "lighthouse.json": "242325063ae3c8215fa72cc168c6ca283a3f6fd81d4d423f9931024f2684cc48",
+    "scenery.png": "74ff40da58f6d9ed8d9f73bb462bf85518cd6e4e5b470ec734b061b9db8b447b",
+    "scenery.json": "ec4e380244089fb787165ca5ea3d79673e0fda8fdd3bc37ba738a767db7cf0e7",
+    "seedling.png": "4c78652a6c5cef077cf8db93c2b70992d531f0fbda74cb26f115d85f29bfb0a2",
+    "seedling.json": "3d5133cb6e150c92691615e3ba713199b74dcff04d46de671f21d1848a50ffed",
+    "turtle.png": "3f9372c5bd6a3eaf20b5d03a59ba0e661c1b2d915ee733ed540287e6c8289ff3",
+    "turtle.json": "0f7499d1b9706f04ceecf3239b6b29e0ea75cb65eb2d55fe90709ef6dc8e321f",
+    "wake.png": "fbd1384a5baf45358bea8ff0f86106e2fbd97b3679699f7ac935508b0c030041",
+    "wake.json": "1f3917de9e7c3d4fe812394f22c193dbf764335f97b0faf8bf69889a8a6f110d",
+    "water.png": "8dee932a4f8b733b74c5cd97711102c99f57761d129e8e5f7891957972cf4684",
+    "water.json": "952ae8f9d77ee02f6ecd3727229835ff6a49c13df7604d18a1b0d0781adb8b69",
+    "sprites.js": "34f85706237e1d3104be5545b1b2523c25771b454085f6b6d302c2fde0300920",
+    "sprites.d.ts": "e9a551b2af217d9971018a5f65950b6661e43f85bd7ffd8e8bb4a6a09d1a0378"
+  }
+}

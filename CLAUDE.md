@@ -34,6 +34,13 @@ There is no test suite or linter.
 - The root `index.html` ("Hello World") is not part of the Docusaurus build. The homepage is `src/pages/index.tsx`.
 - Google Analytics (`react-ga4`) is initialized only inside the homepage component, so a visit that lands directly on a blog post or doc does not load it.
 
+## The game (`/voyage`)
+
+- The new homepage in the making: `src/components/Voyage`. `story.ts` has the texts, `game.ts` the Phaser scene, `route.ts` the path finding, `index.tsx` the card with the buttons. Phaser is loaded with a dynamic import, only on this page.
+- The art is in `art/` and made with `sprite-factory` (see the `sprite` skill). `static/game/sprites` is generated from it: run `sprite-factory pack` after a change, never edit it by hand.
+- The game puts a closed `chest` over each `keepsakes` place of the map, so the map view shows the items but the game hides them.
+- Buoys and hidden treasures (sprite `keepsakes`) on `art/ocean.map.json` find their text by `name`, which must be an `id` in `story.ts`.
+
 ## Blog posts
 
 - Posts are named `blog/YYYY-MM-DD-name.md`. A post with images gets its own folder, with the images beside the markdown file and linked by relative path (see `blog/2024-06-08-tracking-everywhere.md/`, which is a directory despite its name).

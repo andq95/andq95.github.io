@@ -11,9 +11,8 @@
   },
   "settings": {
     "trail": {
-      "bubbles": {"value": 6, "min": 2, "max": 9},
-      "spread": {"value": 8, "min": 4, "max": 14, "step": 0.5},
-      "size": {"value": 3, "min": 1.5, "max": 4.5, "step": 0.1}
+      "size": {"value": 9, "min": 4, "max": 14, "step": 0.5},
+      "gap": {"value": 3.5, "min": 2, "max": 6, "step": 0.5}
     },
     "splash": {
       "drops": {"value": 12, "min": 4, "max": 18},

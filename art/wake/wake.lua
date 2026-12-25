@@ -24,25 +24,14 @@ local function ring(c, radius, flat, arcs, turn, open, color, light)
   end
 end
 
--- Trail: one patch of foam. The game leaves one behind the turtle every few steps.
+-- Trail: the thin ring that a flipper leaves on the water. No foam in the middle: that looks like a puff.
+-- The game puts one at each front flipper with every stroke.
 function fx.trail(c, t, i, set)
-  local own = 0.08 + t * 0.92
-  ring(c, 2 + easeOut(own) * set.spread, 0.85, 5, 0.6, math.max(0, own * 1.5 - 0.5), "v", "a")
-  for k = 1, set.bubbles do
-    local angle = k * 2.4 + c.random(-0.3, 0.3)
-    local reach = (0.35 + 0.65 * easeOut(own)) * set.spread * c.random(0.35, 0.75)
-    local life = own * c.random(1, 1.35)
-    local size = set.size * (1 - life)
-    local x, y = round(math.cos(angle) * reach), round(math.sin(angle) * reach * 0.85)
-    if life < 1 then
-      if size >= 1 then
-        c.disc(x, y, size, "a")
-        c.disc(x, y, size - 0.9, "f")
-      else
-        c.pixel(x, y, life < 0.8 and "f" or "a")
-      end
-    end
-  end
+  local own = 0.05 + t * 0.95
+  local open = math.max(0, own * 1.6 - 0.55)
+  local radius = 1.5 + easeOut(own) * (set.size - 1.5)
+  if own > 0.35 then ring(c, radius - set.gap, 0.88, 3, 2.2, math.max(0.2, open), "v") end
+  ring(c, radius, 0.88, 4, 0.5, open, own < 0.6 and "a" or "v", own < 0.6 and "f" or "a")
 end
 
 -- Splash: a thick ring of foam runs outwards from under the turtle, and drops jump up around it.
