@@ -32,7 +32,7 @@ There is no test suite or linter.
 - `onBrokenLinks: 'throw'` makes any broken internal link fail the build. The docs plugin is off.
 - The homepage `src/pages/index.tsx` is the game (`Voyage`) with the same career as plain text below it (`DryLand`). A change in the career needs both `Voyage/story.ts` and `DryLand/career.ts`. The journal there lists the newest blog posts by itself.
 - Day and night are the light and dark theme of Docusaurus. The colors are in `src/css/custom.css`; `--dusk` is multiplied with the pixel art, and `--sea` must match the result.
-- `static/img/logo.png`, `favicon.ico` and `beach.png` are cut from the turtle and ground sprites, and `social-card.png` is a screenshot of the game.
+- `static/img/logo.png`, `turtle.ico` (the favicon) and `beach.png` are cut from the turtle and ground sprites, and `social-card.png` is a screenshot of the game.
 - Google Analytics (`react-ga4`) is initialized only inside the homepage component, so a visit that lands directly on a blog post does not load it.
 
 ## The game

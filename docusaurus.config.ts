@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: "Voyaging... (But Probably Taking a Nap)",
   tagline: "Don't worry, the bugs are napping too.",
-  favicon: 'img/favicon.ico',
+  favicon: 'img/turtle.ico',
 
   // Set the production url of your site here
   url: 'https://andq95.github.io',
