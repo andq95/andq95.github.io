@@ -29,14 +29,15 @@ There is no test suite or linter.
 
 ## Things to know
 
-- `onBrokenLinks: 'throw'` makes any broken internal link fail the build. The navbar, footer (`docusaurus.config.ts`) and homepage (`src/pages/index.tsx`) all depend on the tutorial docs, so removing or renaming `docs/intro.md` means updating those too.
-- Much of the site is still the unmodified Docusaurus template: everything in `docs/`, `HomepageFeatures`, the footer, and the GitHub and `editUrl` links pointing to `facebook/docusaurus`. The author's own content is the `blog/` posts and the site title and tagline.
-- The root `index.html` ("Hello World") is not part of the Docusaurus build. The homepage is `src/pages/index.tsx`.
-- Google Analytics (`react-ga4`) is initialized only inside the homepage component, so a visit that lands directly on a blog post or doc does not load it.
+- `onBrokenLinks: 'throw'` makes any broken internal link fail the build. The docs plugin is off.
+- The homepage `src/pages/index.tsx` is the game (`Voyage`) with the same career as plain text below it (`DryLand`). A change in the career needs both `Voyage/story.ts` and `DryLand/career.ts`. The journal there lists the newest blog posts by itself.
+- Day and night are the light and dark theme of Docusaurus. The colors are in `src/css/custom.css`; `--dusk` is multiplied with the pixel art, and `--sea` must match the result.
+- `static/img/logo.png`, `favicon.ico` and `beach.png` are cut from the turtle and ground sprites, and `social-card.png` is a screenshot of the game.
+- Google Analytics (`react-ga4`) is initialized only inside the homepage component, so a visit that lands directly on a blog post does not load it.
 
-## The game (`/voyage`)
+## The game
 
-- The new homepage in the making: `src/components/Voyage`. `story.ts` has the texts, `game.ts` the Phaser scene, `route.ts` the path finding, `index.tsx` the card with the buttons. Phaser is loaded with a dynamic import, only on this page.
+- It is in `src/components/Voyage`. `story.ts` has the texts, `game.ts` the Phaser scene, `route.ts` the path finding, `index.tsx` the card with the buttons. Phaser is loaded with a dynamic import, only on the homepage. It pauses when it is scrolled out of view.
 - The art is in `art/` and made with `sprite-factory` (see the `sprite` skill). `static/game/sprites` is generated from it: run `sprite-factory pack` after a change, never edit it by hand.
 - The game puts a closed `chest` over each `keepsakes` place of the map, so the map view shows the items but the game hides them.
 - Buoys and hidden treasures (sprite `keepsakes`) on `art/ocean.map.json` find their text by `name`, which must be an `id` in `story.ts`.

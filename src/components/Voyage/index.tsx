@@ -1,8 +1,13 @@
 import {useEffect, useRef, useState, type ReactNode} from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import {useColorMode} from '@docusaurus/theme-common';
 import type {VoyageGame} from './game';
 import {BUG_COUNT, INTRO, ISLANDS, TREASURES, bugNote, type Bit} from './story';
 import styles from './styles.module.css';
+
+/** Pixel art of 9 x 9, one path for each. */
+const SUN = 'M4 0h1v1h-1zM4 8h1v1h-1zM0 4h1v1h-1zM8 4h1v1h-1zM1 1h1v1h-1zM7 1h1v1h-1zM1 7h1v1h-1zM7 7h1v1h-1zM3 2h3v1h1v3h-1v1h-3v-1h-1v-3h1z';
+const MOON = 'M3 0h3v1h-1v1h-1v3h1v1h1v1h3v1h-1v1h-5v-1h-1v-1h-1v-1h-1v-3h1v-1h1v-1h1z';
 
 type Status = 'loading' | 'ready' | 'failed';
 interface Note { title: string; when: string; text: string }
@@ -21,6 +26,7 @@ const noteOf = ({name, when, text}: Bit): Note => ({title: name, when, text});
 const withNew = (all: string[], id: string) => (all.includes(id) ? all : [...all, id]);
 
 export default function Voyage(): ReactNode {
+  const page = useRef<HTMLDivElement>(null);
   const sea = useRef<HTMLDivElement>(null);
   const game = useRef<VoyageGame | null>(null);
   const base = useBaseUrl('/game/sprites');
@@ -36,6 +42,7 @@ export default function Voyage(): ReactNode {
   /** The turtle goes on to the next island after each rest. */
   const [drifting, setDrifting] = useState(false);
   const [calm, setCalm] = useState(false);
+  const {colorMode, setColorMode} = useColorMode(), night = colorMode === 'dark';
 
   function arrive(id: string) {
     setAt(ISLANDS.findIndex((island) => island.id === id));
@@ -71,6 +78,25 @@ export default function Voyage(): ReactNode {
       game.current = null;
     };
   }, [base]);
+
+  // The arrow keys steer while the game is in view. Below it they scroll the page, as always.
+  useEffect(() => {
+    if (status !== 'ready' || !page.current) return;
+    let playing = true;
+    const watch = new IntersectionObserver(([{intersectionRatio}]) => {
+      playing = intersectionRatio > 0.5;
+      game.current?.setActive(playing);
+    }, {threshold: [0, 0.5, 1]});
+    const steer = (event: KeyboardEvent) => {
+      if (playing && event.key.startsWith('Arrow') && !event.altKey && !event.ctrlKey && !event.metaKey) event.preventDefault();
+    };
+    watch.observe(page.current);
+    window.addEventListener('keydown', steer);
+    return () => {
+      watch.disconnect();
+      window.removeEventListener('keydown', steer);
+    };
+  }, [status]);
 
   // The text of a bug says how many are left, so it waits for the new number.
   useEffect(() => {
@@ -129,16 +155,25 @@ export default function Voyage(): ReactNode {
   }, [drifting, goal, last, resting, at, text]);
 
   return (
-    <div className={styles.voyage}>
+    <div ref={page} className={styles.voyage}>
       <div className={styles.sea}>
         <div ref={sea} className={styles.canvas} role="img" aria-label="A pixel-art sea with seven islands and a turtle" />
+        <div className={styles.dusk} />
         {status !== 'ready' && <p className={styles.waiting}>{HELP[status]}</p>}
         {goal !== null && <p className={styles.stop}>Next stop: {ISLANDS[goal].title}</p>}
-        {status === 'ready' && <button type="button" className={styles.motion} onClick={switchAnimations}>Animations: {calm ? 'off' : 'on'}</button>}
+        {status === 'ready' && (
+          <div className={styles.switches}>
+            <button type="button" onClick={() => setColorMode(night ? 'light' : 'dark')} title={night ? 'Switch to day' : 'Switch to night'}>
+              <svg className={styles.sky} viewBox="0 0 9 9" aria-hidden="true"><path d={night ? MOON : SUN} /></svg>
+              {night ? "It's night time" : "It's sunny"}
+            </button>
+            <button type="button" onClick={switchAnimations}>Animations: {calm ? 'off' : 'on'}</button>
+          </div>
+        )}
       </div>
-      <section className={styles.card} aria-label="Travel notes">
+      <section className={styles.card} aria-label="The trip">
         <div className={styles.words} aria-live="polite">
-          <h1 className={styles.title}>{title}</h1>
+          <h2 className={styles.title}>{title}</h2>
           <p className={styles.when}>{when}</p>
           <p className={styles.text}>{text}</p>
           {!island && !note && status === 'ready' && <p className={styles.help}>{HELP.ready}</p>}

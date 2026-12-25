@@ -20,6 +20,8 @@ export interface VoyageGame {
   restart(): void;
   /** Calm: the scenery stands still. The turtle always swims, that is the game itself. */
   setCalm(calm: boolean): void;
+  /** Off when the visitor has scrolled to the texts: the game waits and leaves the keys alone. */
+  setActive(active: boolean): void;
   destroy(): void;
 }
 
@@ -31,7 +33,7 @@ const FAST = 2;
 /** Distances from the turtle, in pixels. */
 const ARRIVE = 34, LEAVE = 60, REACH = 48, BUG_REACH = 96;
 /** What fits on the screen at least. */
-const VIEW = { width: 320, height: 180 };
+const VIEW = { width: 320, height: 160 };
 /** How high the item of a chest is: still in it, and floating above it. */
 const ITEM = { inside: 9, above: 20 };
 const TAP = 250;
@@ -56,6 +58,8 @@ class VoyageScene extends Phaser.Scene {
   private bugs: Thing[] = [];
   private landmarks: Thing[] = [];
   private failed = false;
+  private active = true;
+  private listens = false;
   private start: Point = { x: 100, y: 100 };
   private placed: Phaser.GameObjects.Sprite[] = [];
   private at?: Thing;
@@ -114,6 +118,8 @@ class VoyageScene extends Phaser.Scene {
     this.cameras.main.centerOn(this.turtle.x, this.turtle.y);
 
     this.listen();
+    this.listens = true;
+    this.setKeys(this.active);
     this.time.addEvent({ delay: 450, loop: true, callback: this.moveWater, callbackScope: this });
     this.events_.onReady();
   }
@@ -188,6 +194,15 @@ class VoyageScene extends Phaser.Scene {
       if (pointer.getDuration() < TAP) this.path = this.sea.route(this.turtle, pointer.positionToCamera(this.cameras.main) as Phaser.Math.Vector2);
     });
     this.input.on('gameout', () => { this.steering = undefined; });
+  }
+
+  setKeys(on: boolean) {
+    this.active = on;
+    const keyboard = this.listens ? this.input.keyboard : null;
+    // Without a change, a key that is held down must go on.
+    if (!keyboard || keyboard.enabled === on) return;
+    keyboard.enabled = on;
+    keyboard.resetKeys();
   }
 
   private distance({ sprite }: Thing) { return Math.hypot(sprite.x - this.turtle.x, sprite.y - 8 - this.turtle.y); }
@@ -379,6 +394,10 @@ export function startVoyage(parent: HTMLElement, base: string, calm: boolean, ev
     stop: () => scene.stopAlone(),
     restart: () => scene.restart(),
     setCalm: (value) => scene.setCalm(value),
+    setActive: (active) => {
+      scene.setKeys(active);
+      if (active) game.resume(); else game.pause();
+    },
     destroy: () => game.destroy(true),
   };
 }
