@@ -1,0 +1,64 @@
+{
+  "name": "water",
+  "type": "effect",
+  "size": [32, 32],
+  "origin": [16, 16],
+  "script": "water.lua",
+  "palette": {
+    "W": "#28a9ba",
+    "v": "#62d2d6",
+    "a": "#86e3da",
+    "f": "#f2fff8"
+  },
+  "settings": {
+    "ripple": {
+      "width": {"value": 17, "min": 7, "max": 19, "step": 2},
+      "drift": {"value": 4, "min": 0, "max": 8},
+      "bend": {"value": 2, "min": 0, "max": 4, "step": 0.5}
+    },
+    "glint": {
+      "count": {"value": 4, "min": 2, "max": 7},
+      "spread": {"value": 10, "min": 3, "max": 11},
+      "size": {"value": 2, "min": 1, "max": 3.4, "step": 0.2}
+    }
+  },
+  "layers": ["water"],
+  "parts": {},
+  "animations": [
+    {
+      "name": "ripple",
+      "loop": false,
+      "draw": "ripple",
+      "frames": [
+        {"ms": 110},
+        {"ms": 110},
+        {"ms": 110},
+        {"ms": 150},
+        {"ms": 150},
+        {"ms": 150},
+        {"ms": 150},
+        {"ms": 150},
+        {"ms": 110},
+        {"ms": 110}
+      ]
+    },
+    {
+      "name": "glint",
+      "loop": false,
+      "draw": "glint",
+      "frames": [
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80},
+        {"ms": 80}
+      ]
+    }
+  ]
+}

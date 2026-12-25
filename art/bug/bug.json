@@ -1,0 +1,140 @@
+{
+  "name": "bug",
+  "type": "prop",
+  "size": [16, 16],
+  "palette": {
+    "k": "#2a1a2e",
+    "r": "#ee5a4f",
+    "R": "#b23350",
+    "l": "#ff9d8a",
+    "p": "#ff8f9f",
+    "b": "#9fe0ee",
+    "w": "#ffffff",
+    "y": "#ffe066",
+    "n": "#5a5f8c",
+    "N": "#454873"
+  },
+  "layers": ["legs", "shell", "feelers", "head", "bubble", "spark_0", "spark_1"],
+  "outline": {"color": "k", "parts": ["shell", "shell_full", "shell_flat", "head_sleep", "head_awake", "head_happy"]},
+  "parts": {
+    "shell": [
+      "..llrrr..",
+      ".lrrkkrr.",
+      "lrrrkkrrr",
+      "lkkrrrrkR",
+      "rkkrrrrkR",
+      "rrrrkkrRR",
+      ".RRRRRRR."
+    ],
+    "shell_full": [
+      "..llrrr..",
+      ".lrrrrrr.",
+      "lrrrkkrrr",
+      "lrrrkkrrR",
+      "rkkrrrrkR",
+      "rkkrrrrkR",
+      "rrrrkkrRR",
+      ".RRRRRRR."
+    ],
+    "shell_flat": [
+      ".lllrrrr..",
+      "lrrkkrrrr.",
+      "lkkrkkrrkR",
+      "rkkrrrrrkR",
+      ".RRRRRRRR."
+    ],
+    "head_sleep": [
+      ".nnn.",
+      "nnnnn",
+      "nwwwn",
+      "npnnN",
+      ".NNN."
+    ],
+    "head_awake": [
+      ".nww.",
+      "nnwkw",
+      "nnwkw",
+      "npnwN",
+      ".NNN."
+    ],
+    "head_happy": [
+      ".nnn.",
+      "nnwnn",
+      "nwnwn",
+      "npnnN",
+      ".NNN."
+    ],
+    "legs": [
+      "k..k..k",
+      "k..k..k"
+    ],
+    "legs_air": [
+      "k..k..k"
+    ],
+    "feelers_low": [
+      "..k",
+      "kk."
+    ],
+    "feelers_up": [
+      "k..k",
+      "k.k.",
+      ".kk."
+    ],
+    "bubble_1": [
+      "b"
+    ],
+    "bubble_2": [
+      "wb",
+      "bb"
+    ],
+    "bubble_3": [
+      ".b.",
+      "wbb",
+      ".b."
+    ],
+    "bubble_4": [
+      ".bb.",
+      "wwbb",
+      "wbbb",
+      ".bb."
+    ],
+    "spark_big": [
+      ".y.",
+      "ywy",
+      ".y."
+    ]
+  },
+  "animations": [
+    {
+      "name": "sleep",
+      "loop": true,
+      "frames": [
+        {"ms": 200, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_low", "x": 9, "y": 6}, "head": {"part": "head_sleep", "x": 8, "y": 8}, "bubble": {"part": "bubble_1", "x": 12, "y": 10}}},
+        {"ms": 180, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_low", "x": 9, "y": 6}, "head": {"part": "head_sleep", "x": 8, "y": 8}, "bubble": {"part": "bubble_2", "x": 12, "y": 8}}},
+        {"ms": 180, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_full", "x": 1, "y": 4}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_sleep", "x": 8, "y": 7}, "bubble": {"part": "bubble_2", "x": 12, "y": 7}}},
+        {"ms": 180, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_full", "x": 1, "y": 4}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_sleep", "x": 8, "y": 7}, "bubble": {"part": "bubble_3", "x": 12, "y": 6}}},
+        {"ms": 260, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_full", "x": 1, "y": 4}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_sleep", "x": 8, "y": 7}, "bubble": {"part": "bubble_4", "x": 12, "y": 5}}},
+        {"ms": 260, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_full", "x": 1, "y": 4}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_sleep", "x": 8, "y": 7}, "bubble": {"part": "bubble_4", "x": 12, "y": 5}}},
+        {"ms": 160, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_full", "x": 1, "y": 4}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_sleep", "x": 8, "y": 7}, "bubble": {"part": "bubble_3", "x": 12, "y": 6}}},
+        {"ms": 160, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_low", "x": 9, "y": 6}, "head": {"part": "head_sleep", "x": 8, "y": 8}, "bubble": {"part": "bubble_3", "x": 12, "y": 7}}},
+        {"ms": 180, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_low", "x": 9, "y": 6}, "head": {"part": "head_sleep", "x": 8, "y": 8}, "bubble": {"part": "bubble_2", "x": 12, "y": 8}}},
+        {"ms": 260, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_low", "x": 9, "y": 6}, "head": {"part": "head_sleep", "x": 8, "y": 8}, "bubble": {"part": "bubble_1", "x": 12, "y": 10}}}
+      ]
+    },
+    {
+      "name": "found",
+      "loop": false,
+      "frames": [
+        {"ms": 110, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_awake", "x": 8, "y": 7}}},
+        {"ms": 90, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_flat", "x": 1, "y": 7}, "feelers": {"part": "feelers_low", "x": 9, "y": 5}, "head": {"part": "head_awake", "x": 8, "y": 7}}},
+        {"ms": 55, "cels": {"legs": {"part": "legs_air", "x": 2, "y": 11}, "shell": {"part": "shell_full", "x": 1, "y": 3}, "feelers": {"part": "feelers_up", "x": 9, "y": 3}, "head": {"part": "head_awake", "x": 8, "y": 6}}},
+        {"ms": 70, "cels": {"legs": {"part": "legs_air", "x": 2, "y": 9}, "shell": {"part": "shell", "x": 1, "y": 2}, "feelers": {"part": "feelers_up", "x": 9, "y": 1}, "head": {"part": "head_awake", "x": 8, "y": 4}}},
+        {"ms": 80, "cels": {"legs": {"part": "legs_air", "x": 2, "y": 9}, "shell": {"part": "shell", "x": 1, "y": 2}, "feelers": {"part": "feelers_up", "x": 9, "y": 1}, "head": {"part": "head_happy", "x": 8, "y": 4}, "spark_0": {"part": "spark_big", "x": 0, "y": 0}, "spark_1": {"part": "spark_big", "x": 13, "y": 3}}},
+        {"ms": 60, "cels": {"legs": {"part": "legs_air", "x": 2, "y": 11}, "shell": {"part": "shell", "x": 1, "y": 4}, "feelers": {"part": "feelers_up", "x": 9, "y": 3}, "head": {"part": "head_happy", "x": 8, "y": 6}, "spark_0": {"part": "spark_big", "x": 0, "y": 0}, "spark_1": {"part": "spark_big", "x": 13, "y": 3}}},
+        {"ms": 90, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_flat", "x": 1, "y": 7}, "feelers": {"part": "feelers_up", "x": 9, "y": 4}, "head": {"part": "head_happy", "x": 8, "y": 7}}},
+        {"ms": 120, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell_full", "x": 1, "y": 4}, "feelers": {"part": "feelers_up", "x": 9, "y": 4}, "head": {"part": "head_happy", "x": 8, "y": 7}}},
+        {"ms": 500, "cels": {"legs": {"part": "legs", "x": 2, "y": 12}, "shell": {"part": "shell", "x": 1, "y": 5}, "feelers": {"part": "feelers_up", "x": 9, "y": 4}, "head": {"part": "head_happy", "x": 8, "y": 7}}}
+      ]
+    }
+  ]
+}

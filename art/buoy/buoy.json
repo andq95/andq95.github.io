@@ -1,0 +1,247 @@
+{
+  "name": "buoy",
+  "type": "prop",
+  "size": [32, 32],
+  "palette": {
+    "k": "#2a1a2e",
+    "r": "#ee5a4f",
+    "R": "#b23350",
+    "l": "#ff9d8a",
+    "w": "#fff8ec",
+    "W": "#c9bfd0",
+    "y": "#ffe066",
+    "Y": "#f5a93b",
+    "h": "#fffbe0",
+    "g": "#5fce6a",
+    "G": "#2f9160",
+    "v": "#62d2d6",
+    "a": "#86e3da",
+    "f": "#f2fff8",
+    "e": "#b6f2a0"
+  },
+  "layers": ["water", "float", "foam"],
+  "outline": {"color": "k", "parts": ["float_waiting_mid", "float_waiting_left", "float_waiting_right", "float_ready_mid", "float_ready_left", "float_ready_right", "float_visited_mid", "float_visited_left", "float_visited_right"]},
+  "rig": {
+    "water": {"at": [16, 26]},
+    "float": {"at": [16, 27]},
+    "foam": {"at": [16, 26]}
+  },
+  "pivots": {
+    "water_a": [10, 3],
+    "foam_a": [9, 1],
+    "foam_b": [9, 1],
+    "float_waiting_mid": [8, 13],
+    "float_waiting_left": [8, 13],
+    "float_waiting_right": [8, 13],
+    "float_ready_mid": [8, 13],
+    "float_ready_left": [8, 13],
+    "float_ready_right": [8, 13],
+    "float_visited_mid": [8, 13],
+    "float_visited_left": [8, 13],
+    "float_visited_right": [8, 13]
+  },
+  "parts": {
+    "water_a": [
+      "......vvvvvvvvv......",
+      "...vvvaaaaaaaaavvv...",
+      ".vvaaaaaaaaaaaaaaavv.",
+      "vaaaaaaaaaaaaaaaaaaav",
+      ".vvaaaaaaaaaaaaaaavv.",
+      "...vvvvvvvvvvvvvvv..."
+    ],
+    "foam_a": [
+      "ff...............ff",
+      "afff...........fffa",
+      ".aafffffffffffffaa.",
+      "....aaafffffaaa...."
+    ],
+    "foam_b": [
+      ".f...............f.",
+      "fff.............fff",
+      ".afffffffffffffffa.",
+      "...aaafffffffaaa..."
+    ],
+    "float_waiting_mid": [
+      ".....rrrrrrr.....",
+      "...rrrrrrrrrrr...",
+      "..rllllrrrrrrrr..",
+      ".rrllllrrrrrrrrR.",
+      "rrrrrrrrrrrrrrrRR",
+      "wrrrrrrrrrrrrrrRW",
+      "wwwwrrrrrrrrrwwWW",
+      "wwwwwwwwwwwwwwWWW",
+      "wwwwwwwwwwwwwwWWW",
+      "rrrrwwwwwwwwwRRRR",
+      ".rrrrrrrrrrRRRRR.",
+      "..rrrrrrrRRRRRR..",
+      "...RRRRRRRRRRR...",
+      ".....RRRRRRR....."
+    ],
+    "float_waiting_left": [
+      ".....rrrrrrr.....",
+      "...rrrrrrrrrrr...",
+      "..rllllrrrrrrrr..",
+      ".rrllllrrrrrrrrR.",
+      "rrrrrrrrrrrrrrrRW",
+      "rrrrrrrrrrrrrwwWW",
+      "rrrrrrrrrrrwwwwWW",
+      "wwwwwwwwwwwwwwWWR",
+      "wwwwwwwwwwwwwwRRR",
+      "wwwwwwwwwwwrrRRRR",
+      ".rrrrrrrrrrRRRRR.",
+      "..rrrrrrrRRRRRR..",
+      "...RRRRRRRRRRR...",
+      ".....RRRRRRR....."
+    ],
+    "float_waiting_right": [
+      ".....rrrrrrr.....",
+      "...rrrrrrrrrrr...",
+      "..rllllrrrrrrrr..",
+      ".rrllllrrrrrrrrR.",
+      "wrrrrrrrrrrrrrrRR",
+      "wwwwrrrrrrrrrrrRR",
+      "wwwwwwrrrrrrrrrRR",
+      "rwwwwwwwwwwwwwWWW",
+      "rrrwwwwwwwwwwwWWW",
+      "rrrrrrwwwwwwwWWWW",
+      ".rrrrrrrrrrRRRRR.",
+      "..rrrrrrrRRRRRR..",
+      "...RRRRRRRRRRR...",
+      ".....RRRRRRR....."
+    ],
+    "float_ready_mid": [
+      ".....yyyyyyy.....",
+      "...yyyyyyyyyyy...",
+      "..yhhhhyyyyyyyy..",
+      ".yyhhhhyyyyyyyyY.",
+      "yyyyyyyyyyyyyyyYY",
+      "wyyyyyyyyyyyyyyYW",
+      "wwwwyyyyyyyyywwWW",
+      "wwwwwwwwwwwwwwWWW",
+      "wwwwwwwwwwwwwwWWW",
+      "yyyywwwwwwwwwYYYY",
+      ".yyyyyyyyyyYYYYY.",
+      "..yyyyyyyYYYYYY..",
+      "...YYYYYYYYYYY...",
+      ".....YYYYYYY....."
+    ],
+    "float_ready_left": [
+      ".....yyyyyyy.....",
+      "...yyyyyyyyyyy...",
+      "..yhhhhyyyyyyyy..",
+      ".yyhhhhyyyyyyyyY.",
+      "yyyyyyyyyyyyyyyYW",
+      "yyyyyyyyyyyyywwWW",
+      "yyyyyyyyyyywwwwWW",
+      "wwwwwwwwwwwwwwWWY",
+      "wwwwwwwwwwwwwwYYY",
+      "wwwwwwwwwwwyyYYYY",
+      ".yyyyyyyyyyYYYYY.",
+      "..yyyyyyyYYYYYY..",
+      "...YYYYYYYYYYY...",
+      ".....YYYYYYY....."
+    ],
+    "float_ready_right": [
+      ".....yyyyyyy.....",
+      "...yyyyyyyyyyy...",
+      "..yhhhhyyyyyyyy..",
+      ".yyhhhhyyyyyyyyY.",
+      "wyyyyyyyyyyyyyyYY",
+      "wwwwyyyyyyyyyyyYY",
+      "wwwwwwyyyyyyyyyYY",
+      "ywwwwwwwwwwwwwWWW",
+      "yyywwwwwwwwwwwWWW",
+      "yyyyyywwwwwwwWWWW",
+      ".yyyyyyyyyyYYYYY.",
+      "..yyyyyyyYYYYYY..",
+      "...YYYYYYYYYYY...",
+      ".....YYYYYYY....."
+    ],
+    "float_visited_mid": [
+      ".....ggggggg.....",
+      "...ggggggggggg...",
+      "..geeeegggggggg..",
+      ".ggeeeeggggggggG.",
+      "gggggggggggggggGG",
+      "wggggggggggggggGW",
+      "wwwwgggggggggwwWW",
+      "wwwwwwwwwwwwwwWWW",
+      "wwwwwwwwwwwwwwWWW",
+      "ggggwwwwwwwwwGGGG",
+      ".ggggggggggGGGGG.",
+      "..gggggggGGGGGG..",
+      "...GGGGGGGGGGG...",
+      ".....GGGGGGG....."
+    ],
+    "float_visited_left": [
+      ".....ggggggg.....",
+      "...ggggggggggg...",
+      "..geeeegggggggg..",
+      ".ggeeeeggggggggG.",
+      "gggggggggggggggGW",
+      "gggggggggggggwwWW",
+      "gggggggggggwwwwWW",
+      "wwwwwwwwwwwwwwWWG",
+      "wwwwwwwwwwwwwwGGG",
+      "wwwwwwwwwwwggGGGG",
+      ".ggggggggggGGGGG.",
+      "..gggggggGGGGGG..",
+      "...GGGGGGGGGGG...",
+      ".....GGGGGGG....."
+    ],
+    "float_visited_right": [
+      ".....ggggggg.....",
+      "...ggggggggggg...",
+      "..geeeegggggggg..",
+      ".ggeeeeggggggggG.",
+      "wggggggggggggggGG",
+      "wwwwgggggggggggGG",
+      "wwwwwwgggggggggGG",
+      "gwwwwwwwwwwwwwWWW",
+      "gggwwwwwwwwwwwWWW",
+      "ggggggwwwwwwwWWWW",
+      ".ggggggggggGGGGG.",
+      "..gggggggGGGGGG..",
+      "...GGGGGGGGGGG...",
+      ".....GGGGGGG....."
+    ]
+  },
+  "animations": [
+    {
+      "name": "waiting",
+      "loop": true,
+      "frames": [
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_waiting_mid"}, "foam": {"part": "foam_a"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_waiting_right", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_waiting_mid", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_waiting_mid"}, "foam": {"part": "foam_a"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_waiting_left", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_waiting_mid", "y": -1}, "foam": {"part": "foam_b"}}}
+      ]
+    },
+    {
+      "name": "ready",
+      "loop": true,
+      "frames": [
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_ready_mid"}, "foam": {"part": "foam_a"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_ready_right", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_ready_mid", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_ready_mid"}, "foam": {"part": "foam_a"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_ready_left", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_ready_mid", "y": -1}, "foam": {"part": "foam_b"}}}
+      ]
+    },
+    {
+      "name": "visited",
+      "loop": true,
+      "frames": [
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_visited_mid"}, "foam": {"part": "foam_a"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_visited_right", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_visited_mid", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_visited_mid"}, "foam": {"part": "foam_a"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_visited_left", "y": -1}, "foam": {"part": "foam_b"}}},
+        {"ms": 260, "cels": {"water": {"part": "water_a"}, "float": {"part": "float_visited_mid", "y": -1}, "foam": {"part": "foam_b"}}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "level": "warning",
+    "check": "ground",
+    "message": "The bottom edge moves between frames (rows 13, 11, 9)."
+  }
+]
