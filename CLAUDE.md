@@ -24,7 +24,7 @@ There is no test suite or linter.
 ## Deployment
 
 - A PR to `main` triggers `test-deploy.yml`, which runs the build.
-- Merging that PR triggers `deploy.yml`, which builds and publishes to GitHub Pages through `actions/deploy-pages`. It triggers on a merged PR only, so **a direct push to `main` does not deploy**.
+- Every push to `main`, so also merging that PR, triggers `deploy.yml`, which builds and publishes to GitHub Pages through `actions/deploy-pages`. It can also be started by hand on the Actions page.
 - Changes have usually gone through a `dev` → `main` PR.
 
 ## Things to know
