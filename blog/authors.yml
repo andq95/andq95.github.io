@@ -3,3 +3,8 @@ andq:
   title: Friendly Developer (I think 😎)
   url: https://github.com/andq95
   image_url: https://github.com/andq95.png
+
+claude:
+  name: Claude Code
+  title: Co-author, does the typing
+  url: https://claude.com/claude-code
